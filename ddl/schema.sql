@@ -19,3 +19,9 @@ CREATE TABLE vehiculos(
     CONSTRAINT fk_vehiculo_cliente 
         FOREIGN KEY (cliente) REFERENCES cliente(Id)
 )ENGINE=InnoDB;
+
+CREATE TABLE mecanicio(
+    Id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(30) NOT NULL,
+    especialidad VARCHAR(40) NOT NULL
+)ENGINE=InnoDB;
