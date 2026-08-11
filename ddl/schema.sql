@@ -1,8 +1,3 @@
--- =========================================================
--- Garage Elite Campus
--- DDL: base de datos, tablas, llaves y restricciones
--- =========================================================
-
 DROP DATABASE IF EXISTS campuslands_mysql;
 CREATE DATABASE campuslands_mysql
     CHARACTER SET utf8mb4
